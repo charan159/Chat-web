@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat-X</title>
+    <script defer src="http://localhost:8000/socket.io/socket.io.js"></script>
+    <script defer src="js/client.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="navbar" style="display: flex; align-items: center; justify-content: space-between; padding: 0 1rem;">
+    <img src="chat.png" alt="Chat-X Logo" style="width:40px; height:40px;">
+    <h1 style="margin: 0;">Chat-web</h1>
+</nav>
+
+    <div class="container">
+        <!-- <div class="message-left">Hello How are You</div>
+        <div class="message-right">yes iam fine</div>
+        <div class="message-center">User1 joined the chat</div> -->
+    </div>
+
+    <form action="#" id="form-container" class="form-container">
+        <input type="text" id="userInput" placeholder="Type your message..." />
+        <button class="btn" type="submit">Send</button>
+    </form>
+</body>
+</html>
